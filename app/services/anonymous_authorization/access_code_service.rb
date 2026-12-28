@@ -24,7 +24,7 @@ module AnonymousAuthorization
     end
 
     def authorize?(code)
-      current_code == code&.strip
+      code.is_a?(String) && code.present? && current_code == code.strip
     end
   end
 end

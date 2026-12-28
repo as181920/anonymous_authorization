@@ -20,8 +20,8 @@ module AnonymousAuthorization
     private
 
       def set_resource
-        @resource = (params.dig(:authorization, :resource_gid) || params[:resource_gid])
-          &.then { |resource_gid| GlobalID::Locator.locate resource_gid }
+        resource_gid = action_name == "new" ? params[:resource_gid] : authorization_params[:resource_gid]
+        @resource = GlobalID::Locator.locate(resource_gid) if resource_gid.present?
       end
 
       def ensure_resource_presence
@@ -31,7 +31,7 @@ module AnonymousAuthorization
       end
 
       def authorization_params
-        params.fetch(:authorization, {}).permit :resource_gid, :access_code, :expires_at, :redirect_url
+        @authorization_params ||= params.expect(authorization: %i[resource_gid access_code expires_at redirect_url])
       end
   end
 end
