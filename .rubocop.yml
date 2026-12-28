@@ -31,20 +31,25 @@ Layout/LineLength:
   Max: 150
 
 Metrics/AbcSize:
+  Enabled: true
   Max: 35
 
 Metrics/CyclomaticComplexity:
+  Enabled: true
   Max: 10
 
 Metrics/PerceivedComplexity:
+  Enabled: true
   Max: 10
 
 Metrics/MethodLength:
+  Enabled: true
   Max: 10
   Exclude:
     - "db/migrate/*.rb"
 
 Metrics/BlockLength:
+  Enabled: true
   Exclude:
     - "**/*.rake"
     - "config/environments/*.rb"

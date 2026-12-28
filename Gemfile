@@ -3,6 +3,9 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 # Specify your gem's dependencies in anonymous_authorization.gemspec.
 gemspec
+gem "rails", ">= 8.1.4.1"
+gem "brakeman", "~> 8.0"
+gem "bundle-audit"
 
 gem "debug"
 gem "rubocop"
