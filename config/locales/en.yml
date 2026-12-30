@@ -2,6 +2,7 @@
 en:
   anonymous_authorization:
     engine: "Anonymous Authorization"
+    welcome: "Welcome"
     user: "User"
     binding: "Binding"
     dashboard: "Dashboard"

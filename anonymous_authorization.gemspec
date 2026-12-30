@@ -23,5 +23,6 @@ Gem::Specification.new do |spec|
   end
 
   spec.add_dependency "browser"
+  spec.add_dependency "jbuilder"
   spec.add_dependency "rails", ">= 8.1.4"
 end

@@ -2,6 +2,7 @@
 zh-CN:
   anonymous_authorization:
     engine: "匿名授权服务"
+    welcome: "欢迎使用匿名授权服务"
     user: "用户"
     binding: "关联"
     dashboard: "概览"

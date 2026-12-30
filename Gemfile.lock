@@ -1,6 +1,6 @@
 GIT
   remote: git@gitlab.dd-life.com:corp.front_end/easy_style_engine.git
-  revision: 247d5dd54bc1f1009317307a7f14f4abaf7db770
+  revision: abc445db788b3596ac0bae6d4837e2c96d72c728
   branch: main
   specs:
     easy_style (0.3.0)
@@ -10,6 +10,7 @@ GIT
       image_processing (~> 2.0)
       importmap-rails
       inline_svg
+      jbuilder
       kaminari
       propshaft
       rails (>= 8.1.4)
@@ -24,6 +25,7 @@ PATH
   specs:
     anonymous_authorization (0.2.0)
       browser
+      jbuilder
       rails (>= 8.1.4)
 
 GEM
@@ -200,6 +202,9 @@ GEM
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
+    jbuilder (2.15.1)
+      actionview (>= 7.0.0)
+      activesupport (>= 7.0.0)
     json (3.1.0)
     kaminari (1.2.2)
       activesupport (>= 4.1.0)
@@ -262,8 +267,7 @@ GEM
     parser (3.3.13.0)
       ast (~> 2.4.1)
       racc
-    pg (1.6.1)
-    pg (1.6.1-x86_64-linux)
+    pg (1.7.1-x86_64-linux)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)

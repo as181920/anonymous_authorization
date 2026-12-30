@@ -1,7 +1,7 @@
 module AnonymousAuthorization
   class WelcomeController < ApplicationController
-    def index
-      render layout: false
-    end
+    layout false
+
+    def index; end
   end
 end

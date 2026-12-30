@@ -1,3 +1,4 @@
+require "jbuilder"
 require "browser"
 
 module AnonymousAuthorization
